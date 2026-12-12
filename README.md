@@ -1,22 +1,12 @@
-# Hey guys
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg">
+  <img alt="Mahmut Ergöz — systems developer" src="./dark_mode.svg" width="100%">
+</picture>
 
-I'm Offihito, a **16 y.o. web developer** who mostly does experiments in free time.
+### Current project — AvoryOS
 
-- Vanilla JS / HTML / CSS / Tailwind / jQuery / Node.js / PHP / MySQL / C / 
+An independent x86-64 operating system built from scratch, focused on Linux userland compatibility and native desktop support.
 
-## What Projects i made?
-| Project | Description | Highlights |
-|---------|-------------|------------|
-| **Lakeban** | Social media platform | 330+ active users |
-| **Forkit** | Feature-rich browser |  Unblocks regional content • Ad blocking |
-| **ReconC** | C decompiler | Binary → Debug symbols → Original C code |
-| **AvoryOS** | x86_64 OS |  Runs most Linux software |
-| **Krexo** | Multi-protocol bootloader | Currently Supports custom **Krexo-protocol** |
+`Kernel development` · `glibc / musl` · `Linux compatibility` · `Performance`
 
-Thanks for reading my README.md
-
-![Visitor Count](https://komarev.com/ghpvc/?username=Offihito)
-
-| if you're interested in talking |
-
-Hit me up on **Discord:**: Offihito
